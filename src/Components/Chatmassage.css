@@ -1,0 +1,27 @@
+.chat-bubble {
+  display: flex;
+  align-items: center;
+  max-width: 70%;
+  padding: 10px 15px;
+  border-radius: 20px;
+  word-wrap: break-word;
+}
+
+.chat-bubble.user {
+  background: #dcf8c6;
+  align-self: flex-end;
+  border-bottom-right-radius: 0;
+}
+
+.chat-bubble.robot {
+  background: #e5e5ea;
+  align-self: flex-start;
+  border-bottom-left-radius: 0;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin: 0 10px;
+}

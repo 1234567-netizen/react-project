@@ -1,0 +1,28 @@
+.input-container {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  background: #f7f7f7;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.input-container button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background: #4a90e2;
+  border: none;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.input-container button:hover {
+  background: #357ab8;
+}
